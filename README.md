@@ -1,4 +1,4 @@
-## Hi, I'm Romina 👋
+## Hi, I'm Romi 👋
 
 Software Developer & Data Analyst based in Argentina 🇦🇷
 
