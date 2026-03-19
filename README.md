@@ -1,6 +1,6 @@
 ## Hi, I'm Romi 👋
 
-Software Developer & Data Analyst based in Argentina 🇦🇷
+Software Developer & Data Analyst
 
 Backend engineer, expanding into full-stack and data analysis —
 I like the whole picture, from database to UI to the insight behind the numbers.
